@@ -19,7 +19,7 @@ npm install
 npm run dev
 ```
 
-App listens on `0.0.0.0:8080`.
+App listens on `127.0.0.1:8080`. The sandbox live preview is reached from outside this process; opt in with `DEV_BIND_HOST=0.0.0.0 npm run dev` (port stays 8080).
 
 ```bash
 npm run typecheck
